@@ -13,7 +13,7 @@ It collects public place data from several sites, normalizes it into one schema,
 | digital_cosmonaut | 116 | 116 | KML feed |
 | abandoned_berlin | 110 | 110 | KML feed |
 | lost_foundations | 100 | 100 | Berlin hub; entries marked `generated` |
-| **Total** | **11,909** | **11,296** | 499 in the Berlin bbox |
+| **Total** | **11,909** | **11,431** | 631 in the Berlin bbox; 568 map frames |
 
 Blocked, not scraped: Urbexology (Pro), Lostplace Map (membership), Lostplace Club (login), Decay Nation (app), UrbexVault (paid).
 
