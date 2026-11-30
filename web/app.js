@@ -435,8 +435,12 @@ function wireChips(containerId, key) {
   container.addEventListener("click", (event) => {
     const chip = event.target.closest(".chip");
     if (!chip) return;
-    for (const c of container.querySelectorAll(".chip")) c.classList.remove("is-on");
+    for (const c of container.querySelectorAll(".chip")) {
+      c.classList.remove("is-on");
+      c.setAttribute("aria-pressed", "false");
+    }
     chip.classList.add("is-on");
+    chip.setAttribute("aria-pressed", "true");
     state[key] = chip.dataset[key];
     applyFilters();
   });

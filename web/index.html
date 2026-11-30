@@ -48,22 +48,22 @@
             <div class="filter" role="group" aria-label="Confidence">
               <span class="filter-label">Confidence</span>
               <div class="chips" id="qualityChips">
-                <button class="chip is-on" data-quality="all" type="button">All</button>
-                <button class="chip" data-quality="documented" type="button">Documented</button>
-                <button class="chip" data-quality="listed" type="button">Listed</button>
-                <button class="chip" data-quality="generated" type="button">Generated</button>
+                <button class="chip is-on" data-quality="all" type="button" aria-pressed="true">All</button>
+                <button class="chip" data-quality="documented" type="button" aria-pressed="false">Documented</button>
+                <button class="chip" data-quality="listed" type="button" aria-pressed="false">Listed</button>
+                <button class="chip" data-quality="generated" type="button" aria-pressed="false">Generated</button>
               </div>
             </div>
 
             <div class="filter" role="group" aria-label="Source">
               <span class="filter-label">Source</span>
               <div class="chips" id="sourceChips">
-                <button class="chip is-on" data-source="all" type="button">All</button>
-                <button class="chip" data-source="abandoned_berlin" type="button">Abandoned Berlin</button>
-                <button class="chip" data-source="digital_cosmonaut" type="button">Digital Cosmonaut</button>
-                <button class="chip" data-source="urbex_hunt" type="button">UrbexHunt</button>
-                <button class="chip" data-source="urbex_buddies" type="button">Urbex Buddies</button>
-                <button class="chip" data-source="lost_foundations" type="button">LostFoundations</button>
+                <button class="chip is-on" data-source="all" type="button" aria-pressed="true">All</button>
+                <button class="chip" data-source="abandoned_berlin" type="button" aria-pressed="false">Abandoned Berlin</button>
+                <button class="chip" data-source="digital_cosmonaut" type="button" aria-pressed="false">Digital Cosmonaut</button>
+                <button class="chip" data-source="urbex_hunt" type="button" aria-pressed="false">UrbexHunt</button>
+                <button class="chip" data-source="urbex_buddies" type="button" aria-pressed="false">Urbex Buddies</button>
+                <button class="chip" data-source="lost_foundations" type="button" aria-pressed="false">LostFoundations</button>
               </div>
             </div>
           </div>
@@ -105,12 +105,12 @@
     </main>
   </div>
 
-  <dialog id="method" class="method">
+  <dialog id="method" class="method" aria-labelledby="methodTitle">
     <div class="method-head">
       <span class="kicker">Method / sources</span>
       <button class="method-close" id="methodClose" type="button" aria-label="Close method">Close</button>
     </div>
-    <h2>What this atlas is</h2>
+    <h2 id="methodTitle">What this atlas is</h2>
     <p>It merges public records from five urbex and lost-place sources into one map of Berlin. Each pin is a cluster of records. The frame shows the strongest source for that place.</p>
     <h3>Confidence</h3>
     <p><b>Documented</b> means a curated source wrote a story or marked the place. <b>Listed</b> means a public listing. <b>Generated</b> means an automated or synthetic record. Treat generated rows as weak evidence.</p>
