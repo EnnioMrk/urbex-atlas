@@ -345,8 +345,6 @@ function selectSite(site, options = {}) {
     }
   }
   if (scroll) el.detail.scrollIntoView({ behavior: "smooth", block: "nearest" });
-  const row = el.list.querySelector(".row.is-selected");
-  if (row) row.scrollIntoView({ block: "nearest" });
 }
 
 function initMap() {
