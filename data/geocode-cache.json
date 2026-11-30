@@ -1,0 +1,629 @@
+{
+  "890 891 892|berlin": null,
+  "anna immobilien|berlin": null,
+  "abandoned apartment block|berlin": null,
+  "abandoned bnd villa|berlin": null,
+  "abandoned bahnbetriebswerk|berlin": null,
+  "abandoned barracks|berlin": null,
+  "abandoned berufsschule|berlin": null,
+  "abandoned bethanien kirche|berlin": null,
+  "abandoned brewery|berlin": null,
+  "abandoned bunker|berlin": null,
+  "abandoned bunkerklinik|berlin": null,
+  "abandoned car dealership|berlin": null,
+  "abandoned car park|berlin": null,
+  "altglienicker wasserturm|berlin": {
+    "lat": 52.4136283,
+    "lon": 13.5581573,
+    "display_name": "Altglienicker Wasserturm, 17/19, Schirnerstraße, Siedlung Sachsenberg, Kölner Viertel, Altglienicke, Treptow-Köpenick, Berlin, 12524, Deutschland",
+    "type": "water_tower",
+    "importance": 0.00008875486381318407
+  },
+  "amtsgerichtsgefaengnis|berlin": null,
+  "b side offices|berlin": {
+    "lat": 52.5841551,
+    "lon": 13.2914526,
+    "display_name": "B.SIDE Offices, 70A, Berliner Straße, Tegel-Süd, Tegel, Reinickendorf, Berlin, 13507, Deutschland",
+    "type": "construction",
+    "importance": 0.00008875486381318407
+  },
+  "blub erlebnisbad|berlin": null,
+  "baracke|berlin": {
+    "lat": 52.5627311,
+    "lon": 13.4056793,
+    "display_name": "Baracke (abgebrannt), Dolomitenstraße, Tiroler Viertel, Pankow, Berlin, 13187, Deutschland",
+    "type": "ruins",
+    "importance": 0.00008875486381318407
+  },
+  "bayer ag|berlin": {
+    "lat": 52.5419476,
+    "lon": 13.3680921,
+    "display_name": "Bayer AG, Müllerstraße, Antonkiez, Wedding, Mitte, Berlin, 13347, Deutschland",
+    "type": "parking",
+    "importance": 0.00008875486381318407
+  },
+  "berlin chemie|berlin": {
+    "lat": 52.3991701,
+    "lon": 13.3848025,
+    "display_name": "Klosterfrau Berlin Chemie, Marienfelde, Tempelhof-Schöneberg, Berlin, Schenkendorf-Krummensee, Deutschland",
+    "type": "industrial",
+    "importance": 0.0800887548638132
+  },
+  "berlin u franzoesische strasse|berlin": null,
+  "berlin lichtenberg w5|berlin": {
+    "lat": 52.5061081,
+    "lon": 13.4893551,
+    "display_name": "Berlin-Lichtenberg W5, Münsterlandstraße, Weitlingkiez, Rummelsburg, Lichtenberg, Berlin, 10317, Deutschland",
+    "type": "signal_box",
+    "importance": 0.00008875486381318407
+  },
+  "berliner stadtmauer|berlin": {
+    "lat": 52.5165092,
+    "lon": 13.4142218,
+    "display_name": "Berliner Stadtmauer, Waisenstraße, Klosterviertel, Spandauer Vorstadt, Mitte, Berlin, 10179, Deutschland",
+    "type": "citywalls",
+    "importance": 0.2733828520337679
+  },
+  "berliner verkehrsbetriebe|berlin": {
+    "lat": 52.4990404,
+    "lon": 13.3763933,
+    "display_name": "Berliner Verkehrsbetriebe, Trebbiner Straße, Möckernkiez, Tempelhofer Vorstadt, Kreuzberg, Friedrichshain-Kreuzberg, Berlin, 10963, Deutschland",
+    "type": "public_transport",
+    "importance": 0.504710196184666
+  },
+  "brueckenwiderlager nahverkehrstangente|berlin": null,
+  "bundesamt fuer bevoelkerungsschutz und katastrophenhilfe|berlin": null,
+  "baeckerei|berlin": {
+    "lat": 52.4366823,
+    "lon": 13.3502302,
+    "display_name": "Bäckerei, Bruchwitzstraße, Alt-Lankwitz, Weinviertel, Lankwitz, Steglitz-Zehlendorf, Berlin, 12247, Deutschland",
+    "type": "bakery",
+    "importance": 0.00008875486381318407
+  },
+  "buerokomplex|berlin": null,
+  "cafe|berlin": {
+    "lat": 52.4929491,
+    "lon": 13.290403,
+    "display_name": "Amazon Locker, Auguste-Viktoria-Straße, Grunewald, Charlottenburg-Wilmersdorf, Berlin, 14193, Deutschland",
+    "type": "parcel_locker",
+    "importance": 0.00008875486381318407
+  },
+  "cecilien center|berlin": null,
+  "curry one|berlin": {
+    "lat": 52.5264306,
+    "lon": 13.3876363,
+    "display_name": "Curry One, 114, Friedrichstraße, Oranienburger Vorstadt, Mitte, Berlin, 10117, Deutschland",
+    "type": "fast_food",
+    "importance": 0.00008875486381318407
+  },
+  "db energie|berlin": {
+    "lat": 52.4813911,
+    "lon": 13.3564296,
+    "display_name": "EUREF-Campus, Rote Insel, Schöneberg, Tempelhof-Schöneberg, Berlin, 10829, Deutschland",
+    "type": "commercial",
+    "importance": 0.0800887548638132
+  },
+  "db netz ag|berlin": null,
+  "ddr stasi krankenhaus berlin buch|berlin": null,
+  "deponie arkenberge|berlin": {
+    "lat": 52.6383624,
+    "lon": 13.4051207,
+    "display_name": "ehem. Deponie Arkenberge, Blankenfelde, Pankow, Berlin, Deutschland",
+    "type": "landfill",
+    "importance": 0.0800887548638132
+  },
+  "deutsche post|berlin": {
+    "lat": 52.5139522,
+    "lon": 13.3310498,
+    "display_name": "Deutsche Post, Salzufer, Spreestadt Charlottenburg, Charlottenburg, Charlottenburg-Wilmersdorf, Berlin, 10587, Deutschland",
+    "type": "post_box",
+    "importance": 0.00008875486381318407
+  },
+  "dorfkirche malchow|berlin": {
+    "lat": 52.5779376,
+    "lon": 13.4827822,
+    "display_name": "Dorfkirche Malchow, Dorfstraße, Malchow, Lichtenberg, Berlin, 13051, Deutschland",
+    "type": "ruins",
+    "importance": 0.1570394422394589
+  },
+  "ehemaliges jugendkulturzentrum abc|berlin": null,
+  "emva appartments|berlin": null,
+  "erzbistum berlin|berlin": null,
+  "feuermelder|berlin": {
+    "lat": 52.5901445,
+    "lon": 13.3252354,
+    "display_name": "Feuermelder, Am Rathauspark, Alt-Wittenau, Wittenau, Reinickendorf, Berlin, 13437, Deutschland",
+    "type": "fire_alarm_box",
+    "importance": 0.00008875486381318407
+  },
+  "field station berlin|berlin": {
+    "lat": 52.4973662,
+    "lon": 13.241158,
+    "display_name": "Field Station Berlin, 10, Teufelsseechaussee, Grunewald, Charlottenburg-Wilmersdorf, Berlin, 14193, Deutschland",
+    "type": "attraction",
+    "importance": 0.00008875486381318407
+  },
+  "flakturm lll l turm|berlin": null,
+  "flughafenfeuerwehr|berlin": {
+    "lat": 52.5534258,
+    "lon": 13.2845438,
+    "display_name": "ehem. Flughafenfeuerwehr, Veilchenweg, KGA Vor den Toren I, Tegel, Reinickendorf, Berlin, 13629, Deutschland",
+    "type": "yes",
+    "importance": 0.00008875486381318407
+  },
+  "flugleitung|berlin": {
+    "lat": 52.5302538,
+    "lon": 13.1239286,
+    "display_name": "ehem. Flugleitung, 27, Am Zeppelinpark, Zeppelin Gewerbepark, Siedlung Hahneberg, Staaken, Spandau, Berlin, 13591, Deutschland",
+    "type": "tower",
+    "importance": 0.2753675655596695
+  },
+  "fort hahneberg|berlin": {
+    "lat": 52.5219306,
+    "lon": 13.1377293,
+    "display_name": "Fort Hahneberg, 50, Peter-Herzog-Weg, Siedlung Hahneberg, Staaken, Spandau, Berlin, 13591, Deutschland",
+    "type": "attraction",
+    "importance": 0.26922332516764147
+  },
+  "friedrichsfelde friedhof|berlin": {
+    "lat": 52.5186509,
+    "lon": 13.5131302,
+    "display_name": "Zentralfriedhof Friedrichsfelde, Lichtenberg, Berlin, Deutschland",
+    "type": "cemetery",
+    "importance": 0.46901845031743994
+  },
+  "fundamentreste baracken des arbeitsdurchgangslager berlin ost|berlin": {
+    "lat": 52.4334448,
+    "lon": 13.7277018,
+    "display_name": "Fundamentreste der Baracken des Arbeitsdurchgangslager Berlin-Ost, Fürstenweg, Rahnsdorf, Treptow-Köpenick, Berlin, 12589, Deutschland",
+    "type": "ruins",
+    "importance": 0.00008875486381318407
+  },
+  "geschuetzgiesserei|berlin": null,
+  "gesellschaft fuer den zivilschutz in berlin e v|berlin": {
+    "lat": 52.6294349,
+    "lon": 13.4857914,
+    "display_name": "Gesellschaft für den Zivilschutz in Berlin e.V. (GZS), 29G, Wiltbergstraße, Buch IV, Buch, Pankow, Berlin, 13125, Deutschland",
+    "type": "yes",
+    "importance": 0.00008875486381318407
+  },
+  "gesteinsreste ehemaligen bismarckwarte|berlin": null,
+  "ghost house on burgsdorfstrasse|berlin": null,
+  "gieserei|berlin": null,
+  "gleichstrom unterwerk gesundbrunnen|berlin": null,
+  "grosser hangar n1|berlin": {
+    "lat": 52.5535809,
+    "lon": 13.2821142,
+    "display_name": "Großer Hangar N1, Flughafen Tegel, Tegel, Reinickendorf, Berlin, 13405, Deutschland",
+    "type": "hangar",
+    "importance": 0.00008875486381318407
+  },
+  "gustav boess freilichtbuehne|berlin": {
+    "lat": 52.5423479,
+    "lon": 13.2802707,
+    "display_name": "Gustav-Böß-Freilichtbühne, Heckerdamm, Großsiedlung Siemensstadt, Charlottenburg-Nord, Charlottenburg-Wilmersdorf, Berlin, 13627, Deutschland",
+    "type": "attraction",
+    "importance": 0.00008875486381318407
+  },
+  "gymnasium|berlin": {
+    "lat": 52.4603271,
+    "lon": 13.3800272,
+    "display_name": "Askanisches Gymnasium, 19-20, Kaiserin-Augusta-Straße, Tempelhof, Tempelhof-Schöneberg, Berlin, 12103, Deutschland",
+    "type": "school",
+    "importance": 0.31620884567581686
+  },
+  "gueterbahnhof buchholz|berlin": null,
+  "gueterbahnhof heinersdorf|berlin": null,
+  "gueterbahnhof hohenschoenhausen|berlin": null,
+  "gueterladestelle niederschoenhausen|berlin": null,
+  "gueterschuppen|berlin": {
+    "lat": 52.5701561,
+    "lon": 13.3846017,
+    "display_name": "Güterschuppen, 2, Schützenstraße, Schönholz, Reinickendorf, Pankow, Berlin, 13409, Deutschland",
+    "type": "shed",
+    "importance": 0.00008875486381318407
+  },
+  "hw 14|berlin": {
+    "lat": 52.5628959,
+    "lon": 13.436341,
+    "display_name": "H-Weg, KGA Freies Land, Heinersdorf, Pankow, Berlin, 13089, Deutschland",
+    "type": "footway",
+    "importance": 0.04008875486381322
+  },
+  "haus 13 printmedien|berlin": {
+    "lat": 52.5805643,
+    "lon": 13.3232129,
+    "display_name": "Haus 13 Printmedien, Olbendorfer Weg, Wittenau, Reinickendorf, Berlin, 13403, Deutschland",
+    "type": "ruins",
+    "importance": 0.00008875486381318407
+  },
+  "haus gesundheit|berlin": {
+    "lat": 52.5222886,
+    "lon": 13.4189853,
+    "display_name": "Haus der Gesundheit, 3, Karl-Marx-Allee, Stralauer Vorstadt, Mitte, Berlin, 10178, Deutschland",
+    "type": "office",
+    "importance": 0.00008875486381318407
+  },
+  "historische kranbahn|berlin": null,
+  "house statistics|berlin": null,
+  "industriebahn tegel friedrichsfelde|berlin": {
+    "lat": 52.5616283,
+    "lon": 13.4767091,
+    "display_name": "Industriebahn Tegel-Friedrichsfelde, Berliner Allee, Weißensee, Pankow, Berlin, 13088, Deutschland",
+    "type": "railway",
+    "importance": 0.2782362227145218
+  },
+  "institut fuer anatomie|berlin": {
+    "lat": 52.5259123,
+    "lon": 13.3809218,
+    "display_name": "Centrum für Anatomie, 57, Luisenstraße, Friedrich-Wilhelm-Stadt, Mitte, Berlin, 10117, Deutschland",
+    "type": "university",
+    "importance": 0.00008875486381318407
+  },
+  "jacobsbrunnen|berlin": {
+    "lat": 52.4326828,
+    "lon": 13.1234217,
+    "display_name": "Jacobsbrunnen, Jacobsbrunnenweg, Wannsee, Steglitz-Zehlendorf, Berlin, 14109, Deutschland",
+    "type": "ruins",
+    "importance": 0.00008875486381318407
+  },
+  "jugendclub trarbacher|berlin": {
+    "lat": 52.55737,
+    "lon": 13.4681733,
+    "display_name": "Jugendclub Trarbacher, Trarbacher Straße, Bruno-Siedlung, Weißensee, Pankow, Berlin, 13088, Deutschland",
+    "type": "yes",
+    "importance": 0.00008875486381318407
+  },
+  "kl fabrikgebaeude|berlin": null,
+  "kongress hotel|berlin": null,
+  "kaetchenweg|berlin": {
+    "lat": 52.3974304,
+    "lon": 13.1450595,
+    "display_name": "Kätchenweg, Kohlhasenbrück, Wannsee, Steglitz-Zehlendorf, Berlin, 14109, Deutschland",
+    "type": "footway",
+    "importance": 0.04008875486381322
+  },
+  "lagerhale|berlin": null,
+  "lockschuppen|berlin": null,
+  "long story short|berlin": {
+    "lat": 52.5059664,
+    "lon": 13.316565,
+    "display_name": "Long Story Short, 134b, Kantstraße, Charlottenburg, Charlottenburg-Wilmersdorf, Berlin, 10625, Deutschland",
+    "type": "cafe",
+    "importance": 0.00008875486381318407
+  },
+  "luna bunker|berlin": {
+    "lat": 52.5747333,
+    "lon": 13.384455,
+    "display_name": "Luna Bunker, Hermann-Hesse-Straße, Schönholz, Niederschönhausen, Pankow, Berlin, 13156, Deutschland",
+    "type": "bunker",
+    "importance": 0.00008875486381318407
+  },
+  "mauritiuskirchcenter|berlin": {
+    "lat": 52.5123337,
+    "lon": 13.4778364,
+    "display_name": "Mauritiuskirchcenter, 3, Mauritiuskirchstraße, Frankfurter Allee Süd, Lichtenberg, Berlin, 10365, Deutschland",
+    "type": "house",
+    "importance": 0.00008875486381318407
+  },
+  "mensa|berlin": {
+    "lat": 52.5376767,
+    "lon": 13.3906915,
+    "display_name": "Mensa, Stralsunder Straße, Brunnenviertel, Gesundbrunnen, Mitte, Berlin, 13355, Deutschland",
+    "type": "canteen",
+    "importance": 0.00008875486381318407
+  },
+  "merika hotel berlin|berlin": {
+    "lat": 52.5369958,
+    "lon": 13.374391,
+    "display_name": "Merika Hotel Berlin, Chausseestraße, Wedding, Mitte, Berlin, 10115, Deutschland",
+    "type": "hotel",
+    "importance": 0.00008875486381318407
+  },
+  "natur park suedgelaende|berlin": {
+    "lat": 52.459052,
+    "lon": 13.3564641,
+    "display_name": "Natur-Park Schöneberger Südgelände, Tälchenweg, Lindenhof, Malerviertel, Schöneberg, Tempelhof-Schöneberg, Berlin, 12157, Deutschland",
+    "type": "board",
+    "importance": 0.00008875486381318407
+  },
+  "place|berlin": null,
+  "portikus des zerstoerten anhalter bahnhofs|berlin": {
+    "lat": 52.5036775,
+    "lon": 13.3825217,
+    "display_name": "Portikus des zerstörten Anhalter Bahnhofs, 6, Askanischer Platz, Zeitungsviertel, Kreuzberg, Friedrichshain-Kreuzberg, Berlin, 10963, Deutschland",
+    "type": "train_station",
+    "importance": 0.4424389152612867
+  },
+  "pumpwerk hohenschoenhausen|berlin": {
+    "lat": 52.5462098,
+    "lon": 13.493405,
+    "display_name": "ehem. Pumpwerk Hohenschönhausen, Waldowstraße, Villenviertel am Orankesee, Märkisches Viertel, Alt-Hohenschönhausen, Lichtenberg, Berlin, 13053, Deutschland",
+    "type": "yes",
+    "importance": 0.00008875486381318407
+  },
+  "reifenwerk|berlin": null,
+  "rosenthaler wohnturm|berlin": {
+    "lat": 52.5992537,
+    "lon": 13.3787154,
+    "display_name": "Rosenthaler Wohnturm, Hauptstraße, Siedlung Eigene Scholle, Rosenthal, Pankow, Berlin, 13158, Deutschland",
+    "type": "ruins",
+    "importance": 0.07194870560319186
+  },
+  "ruine franziskaner klosterkirche|berlin": {
+    "lat": 52.5184314,
+    "lon": 13.4125411,
+    "display_name": "Ruine der Franziskaner-Klosterkirche, Waisenstraße, Klosterviertel, Spandauer Vorstadt, Mitte, Berlin, 10179, Deutschland",
+    "type": "ruins",
+    "importance": 0.2733828520337679
+  },
+  "rutschbahn|berlin": {
+    "lat": 52.4308877,
+    "lon": 13.1241229,
+    "display_name": "Rutschbahn, Mittelweg, Wannsee, Steglitz-Zehlendorf, Berlin, 14109, Deutschland",
+    "type": "ruins",
+    "importance": 0.00008875486381318407
+  },
+  "ruett arena|berlin": {
+    "lat": 52.4840199,
+    "lon": 13.4053429,
+    "display_name": "Rütt-Arena, Lilienthalstraße, Graefekiez, Kreuzberg, Friedrichshain-Kreuzberg, Berlin, 10965, Deutschland",
+    "type": "ruins",
+    "importance": 0.00008875486381318407
+  },
+  "s bahnhof|berlin": {
+    "lat": 52.5071378,
+    "lon": 13.331868,
+    "display_name": "Zoologischer Garten, Jebensstraße, City West, Charlottenburg, Charlottenburg-Wilmersdorf, Berlin, 10623, Deutschland",
+    "type": "station",
+    "importance": 0.47320064110768484
+  },
+  "s dueppel|berlin": {
+    "lat": 52.4287577,
+    "lon": 13.2337835,
+    "display_name": "Düppel, Zehlendorf, Steglitz-Zehlendorf, Berlin, 14163, Deutschland",
+    "type": "quarter",
+    "importance": 0.13342208819714654
+  },
+  "s bahn haltepunkt zehlendorf sued|berlin": null,
+  "s bahn station dueppel kleinmachnow|berlin": null,
+  "s bf wernerwerk|berlin": {
+    "lat": 52.534886,
+    "lon": 13.2760776,
+    "display_name": "S-Bf. Wernerwerk, Siemensdamm, Alt-Siemensstadt, Siemensstadt, Spandau, Berlin, 13629, Deutschland",
+    "type": "train_station",
+    "importance": 0.00008875486381318407
+  },
+  "saatwinkler bruecke|berlin": null,
+  "saatwinkler chaussee|berlin": {
+    "lat": 52.5477697,
+    "lon": 13.2376342,
+    "display_name": "Saatwinkler Chaussee, Neues Gartenfeld, Siemensstadt, Spandau, Berlin, 13599, Deutschland",
+    "type": "residential",
+    "importance": 0.05342208819714653
+  },
+  "santa fe express|berlin": null,
+  "schalthaus berlin pankow|berlin": {
+    "lat": 52.5678225,
+    "lon": 13.4125917,
+    "display_name": "Schalthaus Berlin-Pankow, 116, Berliner Straße, Alt-Pankow, Tiroler Viertel, Pankow, Berlin, 13187, Deutschland",
+    "type": "yes",
+    "importance": 0.00008875486381318407
+  },
+  "schleuse charlottenburg|berlin": {
+    "lat": 52.531053,
+    "lon": 13.2862202,
+    "display_name": "Schleuse Charlottenburg, Rudolf-Wissell-Brücke, Siedlung Charlottenburg-Nord, Charlottenburg-Nord, Charlottenburg-Wilmersdorf, Berlin, 13627, Deutschland",
+    "type": "yes",
+    "importance": 0.23992860907835414
+  },
+  "schmiede karow|berlin": {
+    "lat": 52.6096908,
+    "lon": 13.4819965,
+    "display_name": "Alte Schmiede Karow, Alt-Karow, Karow-Nord, Karow, Pankow, Berlin, 13125, Deutschland",
+    "type": "ruins",
+    "importance": 0.00008875486381318407
+  },
+  "schrottgrosshandlung w schuhmann gmbh|berlin": {
+    "lat": 52.5698885,
+    "lon": 13.3872697,
+    "display_name": "Schrottgroßhandlung W. Schuhmann GmbH, Am Bürgerpark, Schönholz, Niederschönhausen, Pankow, Berlin, 13156, Deutschland",
+    "type": "ruins",
+    "importance": 0.00008875486381318407
+  },
+  "search tower|berlin": {
+    "lat": 52.4971871,
+    "lon": 13.2396689,
+    "display_name": "Search Tower, Die 3, Grunewald, Charlottenburg-Wilmersdorf, Berlin, 14193, Deutschland",
+    "type": "ruins",
+    "importance": 0.00008875486381318407
+  },
+  "second bike|berlin": null,
+  "siemens halske|berlin": {
+    "lat": 52.4471637,
+    "lon": 13.3426247,
+    "display_name": "Siemensstraße/Halskestraße, Halskestraße, Südende, Steglitz, Steglitz-Zehlendorf, Berlin, 12167, Deutschland",
+    "type": "platform",
+    "importance": 0.00008875486381318407
+  },
+  "spreeheim|berlin": {
+    "lat": 52.4253478,
+    "lon": 13.701919,
+    "display_name": "Spreeheim, Wiesenstraße, Siedlung Schönhorst, Müggelheim, Treptow-Köpenick, Berlin, 12559, Deutschland",
+    "type": "yes",
+    "importance": 0.00008875486381318407
+  },
+  "spreepark berlin|berlin": {
+    "lat": 52.4849253,
+    "lon": 13.4889931,
+    "display_name": "Spreepark, Plänterwald, Treptow-Köpenick, Berlin, Deutschland",
+    "type": "construction",
+    "importance": 0.0800887548638132
+  },
+  "spreepark plaenterwald|berlin": {
+    "lat": 52.4849253,
+    "lon": 13.4889931,
+    "display_name": "Spreepark, Plänterwald, Treptow-Köpenick, Berlin, Deutschland",
+    "type": "construction",
+    "importance": 0.0800887548638132
+  },
+  "sprengplatz|berlin": {
+    "lat": 52.4666089,
+    "lon": 13.2197495,
+    "display_name": "Sprengplatz, Nikolassee, Steglitz-Zehlendorf, Berlin, Deutschland",
+    "type": "sand",
+    "importance": 0.10675542153047987
+  },
+  "stasi krankenhaus berlin buch|berlin": null,
+  "stasi gefaengnis|berlin": null,
+  "steilkurve|berlin": {
+    "lat": 52.5004573,
+    "lon": 13.27885,
+    "display_name": "ehem. Steilkurve, AVUS Nordkurve, Westend, Charlottenburg-Wilmersdorf, Berlin, 14055, Deutschland",
+    "type": "ruins",
+    "importance": 0.00008875486381318407
+  },
+  "stellwerk agb|berlin": null,
+  "stromnetz berlin|berlin": {
+    "lat": 52.4291159,
+    "lon": 13.3776259,
+    "display_name": "Stromnetz Berlin, Mariendorf, Tempelhof-Schöneberg, Berlin, Deutschland",
+    "type": "industrial",
+    "importance": 0.0800887548638132
+  },
+  "suedkehre avus|berlin": {
+    "lat": 52.4727555,
+    "lon": 13.2405508,
+    "display_name": "Südkehre der AVUS, AVUS, Grunewald, Charlottenburg-Wilmersdorf, Berlin, 14193, Deutschland",
+    "type": "ruins",
+    "importance": 0.00008875486381318407
+  },
+  "tennisplatz|berlin": null,
+  "terminal innerer ring|berlin": {
+    "lat": 52.5544247,
+    "lon": 13.2893905,
+    "display_name": "Terminal A - Innerer Ring, Fliederweg, KGA Vor den Toren I, Tegel, Reinickendorf, Berlin, 13629, Deutschland",
+    "type": "parking",
+    "importance": 0.00008875486381318407
+  },
+  "terminal b|berlin": {
+    "lat": 52.5541399,
+    "lon": 13.2920506,
+    "display_name": "Terminal B, Zufahrt zum Flughafen Tegel, Tegel, Reinickendorf, Berlin, 13405, Deutschland",
+    "type": "transportation",
+    "importance": 0.00008875486381318407
+  },
+  "terminal d|berlin": {
+    "lat": 52.5523579,
+    "lon": 13.291662,
+    "display_name": "Terminal D, Asternweg, KGA Vor den Toren I, Tegel, Reinickendorf, Berlin, 13629, Deutschland",
+    "type": "yes",
+    "importance": 0.00008875486381318407
+  },
+  "teufelsberg|berlin": {
+    "lat": 52.4977183,
+    "lon": 13.2429543,
+    "display_name": "Teufelsberg, Die 1, Grunewald, Charlottenburg-Wilmersdorf, Berlin, 14193, Deutschland",
+    "type": "viewpoint",
+    "importance": 0.3446563915113022
+  },
+  "teufelsberg berlin|berlin": {
+    "lat": 52.4977183,
+    "lon": 13.2429543,
+    "display_name": "Teufelsberg, 10, Teufelsseechaussee, Grunewald, Charlottenburg-Wilmersdorf, Berlin, 14193, Deutschland",
+    "type": "viewpoint",
+    "importance": 0.3446563915113022
+  },
+  "teufelsbruecke|berlin": {
+    "lat": 52.4195825,
+    "lon": 13.0984439,
+    "display_name": "Teufelsbrücke, Persiusbrücke, Wannsee, Steglitz-Zehlendorf, Berlin, 14109, Deutschland",
+    "type": "memorial",
+    "importance": 0.00008875486381318407
+  },
+  "triebwagenschuppen|berlin": {
+    "lat": 52.4807267,
+    "lon": 13.2524503,
+    "display_name": "Ehem. Triebwagenschuppen, Auerbachstraße, Kleingartenverein Kolonie Hundekehle e.V., Grunewald, Charlottenburg-Wilmersdorf, Berlin, 14193, Deutschland",
+    "type": "ruins",
+    "importance": 0.00008875486381318407
+  },
+  "umspannwerk elektrokohle|berlin": null,
+  "umspannwerk idastrasse|berlin": null,
+  "umspannwerk neue gruenstrasse|berlin": null,
+  "veb isokond|berlin": null,
+  "villa morgenstern|berlin": {
+    "lat": 52.427037,
+    "lon": 13.3232582,
+    "display_name": "Villa Morgenstern, 26, Morgensternstraße, Giesensdorf, Lichterfelde Ost, Lichterfelde, Steglitz-Zehlendorf, Berlin, 12207, Deutschland",
+    "type": "kindergarten",
+    "importance": 0.00008875486381318407
+  },
+  "wasserschutzpolizei bunker|berlin": null,
+  "wasserturm berlin hermsdorf|berlin": {
+    "lat": 52.6273795,
+    "lon": 13.29053,
+    "display_name": "Wasserturm Berlin-Hermsdorf, Frohnauer Straße, Frohnau, Reinickendorf, Berlin, 13465, Deutschland",
+    "type": "water_tower",
+    "importance": 0.00008875486381318407
+  },
+  "wasserturm gaussstrasse|berlin": {
+    "lat": 52.5305156,
+    "lon": 13.3097224,
+    "display_name": "Wasserturm Gaußstraße, Gaußstraße, Mierendorffkiez, Charlottenburg, Charlottenburg-Wilmersdorf, Berlin, 10589, Deutschland",
+    "type": "water_tower",
+    "importance": 0.00008875486381318407
+  },
+  "wasserturm heinersdorf|berlin": {
+    "lat": 52.565647,
+    "lon": 13.4371255,
+    "display_name": "Wasserturm Heinersdorf, Tino-Schwierzina-Straße, Alt-Heinersdorf, Heinersdorf, Pankow, Berlin, 13089, Deutschland",
+    "type": "water_tower",
+    "importance": 0.10540294855860563
+  },
+  "wasserturm krankenhaus neukoelln|berlin": {
+    "lat": 52.4354898,
+    "lon": 13.459566,
+    "display_name": "Wasserturm Krankenhaus Neukölln, Zadekstraße, Buckow 2, Buckow, Neukölln, Berlin, 12351, Deutschland",
+    "type": "water_tower",
+    "importance": 0.00008875486381318407
+  },
+  "wasserturm ostbahnhof|berlin": {
+    "lat": 52.5080597,
+    "lon": 13.4384375,
+    "display_name": "Wasserturm Ostbahnhof, Am Postbahnhof, Mediaspree, Friedrichshain, Friedrichshain-Kreuzberg, Berlin, 10243, Deutschland",
+    "type": "water_tower",
+    "importance": 0.07194870560319186
+  },
+  "wehrtechnische fakultaet|berlin": {
+    "lat": 52.497726,
+    "lon": 13.2427568,
+    "display_name": "Wehrtechnische Fakultät, Die 1, Grunewald, Charlottenburg-Wilmersdorf, Berlin, 14193, Deutschland",
+    "type": "ruins",
+    "importance": 0.00008875486381318407
+  },
+  "wendenheide|berlin": {
+    "lat": 52.4441091,
+    "lon": 13.5543519,
+    "display_name": "KGA Wendenheide, Adlershof-Nord, Adlershof, Treptow-Köpenick, Berlin, Deutschland",
+    "type": "allotments",
+    "importance": 0.0800887548638132
+  },
+  "werftgebaeude|berlin": null,
+  "wirtshaus riemeister|berlin": {
+    "lat": 52.4547729,
+    "lon": 13.2484534,
+    "display_name": "ehem. Wirtshaus Riemeister, Quermatenweg, Onkel Toms Hütte, Zehlendorf, Steglitz-Zehlendorf, Berlin, 14163, Deutschland",
+    "type": "ruins",
+    "importance": 0.00008875486381318407
+  },
+  "zentralflughafen tempelhof|berlin": null,
+  "berlinovo|berlin": {
+    "lat": 52.510946,
+    "lon": 13.5353472,
+    "display_name": "berlinovo, 83, Gensinger Straße, Gensinger Viertel, Friedrichsfelde, Lichtenberg, Berlin, 10315, Deutschland",
+    "type": "property_management",
+    "importance": 0.00008875486381318407
+  },
+  "ehrmaligen badepark in berlin|berlin": null
+}

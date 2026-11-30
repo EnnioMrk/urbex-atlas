@@ -1,0 +1,15 @@
+import { chromium } from 'playwright-core';
+const b = await chromium.launch({executablePath:'/usr/bin/chromium', headless:true, args:['--no-sandbox']});
+const p = await b.newPage({viewport:{width:1440,height:900}});
+p.on('pageerror',e=>console.log('pageerror',String(e).slice(0,200)));
+await p.goto('http://127.0.0.1:8799/',{waitUntil:'networkidle',timeout:60000});
+await p.waitForTimeout(2500);
+await p.locator('.row').first().click();
+await p.waitForTimeout(1600);
+await p.screenshot({path:'/tmp/opencode/urbex-detail.png'});
+console.log('detail hidden', await p.locator('#detail').getAttribute('hidden'));
+console.log('detail name', await p.locator('#detailName').innerText());
+await p.locator('[data-quality="documented"]').click();
+await p.waitForTimeout(600);
+console.log('rows after filter', await p.locator('.row').count());
+await b.close();

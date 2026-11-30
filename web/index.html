@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Urbex Atlas — Berlin, after use</title>
+  <meta name="description" content="A read-only field atlas of documented abandoned places in Berlin. Every frame names its source and confidence.">
+  <meta name="theme-color" content="#e9e5d9">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23151513'/%3E%3Ccircle cx='16' cy='16' r='7' fill='none' stroke='%23b23a2a' stroke-width='2'/%3E%3Cpath d='M16 4v6M16 22v6M4 16h6M22 16h6' stroke='%23e9e5d9' stroke-width='1.5'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="vendor/maplibre-gl.css">
+  <link rel="stylesheet" href="fonts/fonts.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-name">Urbex Atlas</span>
+        <span class="brand-sep">/</span>
+        <span class="brand-place">Berlin</span>
+      </div>
+      <div class="readout" id="readout" aria-live="off">52.5200° N&nbsp;&nbsp;13.4050° E</div>
+      <div class="topcount" id="topcount">568 frames · 5 sources</div>
+      <button class="method-btn" id="methodBtn" type="button">Method</button>
+    </header>
+
+    <main class="shell">
+      <aside class="panel" aria-label="Field index">
+        <div class="panel-inner">
+          <div class="panel-head">
+            <div class="kicker">Field index / 2026</div>
+            <h1>Berlin,<br>after use.</h1>
+            <p class="lede">A read-only atlas of documented abandoned places. Every frame names its source and confidence. No access advice.</p>
+            <dl class="counts">
+              <div><dt>Frames</dt><dd id="countSites">—</dd></div>
+              <div><dt>Documented</dt><dd id="countDocumented">—</dd></div>
+              <div><dt>Records</dt><dd id="countRecords">—</dd></div>
+            </dl>
+          </div>
+
+          <div class="controls">
+            <label class="search" for="q">
+              <span class="search-label">Search</span>
+              <input id="q" type="search" placeholder="Name, district, source" autocomplete="off" spellcheck="false">
+            </label>
+
+            <div class="filter" role="group" aria-label="Confidence">
+              <span class="filter-label">Confidence</span>
+              <div class="chips" id="qualityChips">
+                <button class="chip is-on" data-quality="all" type="button">All</button>
+                <button class="chip" data-quality="documented" type="button">Documented</button>
+                <button class="chip" data-quality="listed" type="button">Listed</button>
+                <button class="chip" data-quality="generated" type="button">Generated</button>
+              </div>
+            </div>
+
+            <div class="filter" role="group" aria-label="Source">
+              <span class="filter-label">Source</span>
+              <div class="chips" id="sourceChips">
+                <button class="chip is-on" data-source="all" type="button">All</button>
+                <button class="chip" data-source="abandoned_berlin" type="button">Abandoned Berlin</button>
+                <button class="chip" data-source="digital_cosmonaut" type="button">Digital Cosmonaut</button>
+                <button class="chip" data-source="urbex_hunt" type="button">UrbexHunt</button>
+                <button class="chip" data-source="urbex_buddies" type="button">Urbex Buddies</button>
+                <button class="chip" data-source="lost_foundations" type="button">LostFoundations</button>
+              </div>
+            </div>
+          </div>
+
+          <section class="detail" id="detail" hidden aria-live="polite">
+            <div class="detail-top">
+              <span class="detail-frame" id="detailFrame">B-000</span>
+              <span class="detail-quality" id="detailQuality">documented</span>
+              <button class="detail-close" id="detailClose" type="button" aria-label="Close frame">Close</button>
+            </div>
+            <h2 class="detail-name" id="detailName">—</h2>
+            <div class="detail-meta" id="detailMeta">—</div>
+            <p class="detail-desc" id="detailDesc"></p>
+            <div class="detail-links" id="detailLinks"></div>
+          </section>
+
+          <div class="listhead" aria-hidden="true">
+            <span>Frame</span><span>Place / source</span>
+          </div>
+          <ol class="list" id="list"></ol>
+          <p class="empty" id="empty" hidden>No frames match this filter.</p>
+
+          <footer class="panel-foot">
+            <span id="footCount">568 mapped frames</span>
+            <span>Coordinates exact · data 30.11.2026</span>
+          </footer>
+        </div>
+      </aside>
+
+      <section class="mapwrap" aria-label="Map of places">
+        <div id="map"></div>
+        <div class="legend" aria-hidden="true">
+          <span><i class="dot documented"></i>Documented</span>
+          <span><i class="dot listed"></i>Listed</span>
+          <span><i class="dot generated"></i>Generated</span>
+        </div>
+        <div class="mapnote">Drag to pan · scroll to zoom · click a frame</div>
+      </section>
+    </main>
+  </div>
+
+  <dialog id="method" class="method">
+    <div class="method-head">
+      <span class="kicker">Method / sources</span>
+      <button class="method-close" id="methodClose" type="button" aria-label="Close method">Close</button>
+    </div>
+    <h2>What this atlas is</h2>
+    <p>It merges public records from five urbex and lost-place sources into one map of Berlin. Each pin is a cluster of records. The frame shows the strongest source for that place.</p>
+    <h3>Confidence</h3>
+    <p><b>Documented</b> means a curated source wrote a story or marked the place. <b>Listed</b> means a public listing. <b>Generated</b> means an automated or synthetic record. Treat generated rows as weak evidence.</p>
+    <h3>Counts</h3>
+    <p id="methodCounts">—</p>
+    <h3>Limits</h3>
+    <p>The map shows only records with coordinates. Some records have no coordinates and do not appear. Coordinates come from the source and are shown as published. The site gives no access advice, no entry information, and no legal claims. Many places are private property or dangerous.</p>
+    <h3>Sources</h3>
+    <ul>
+      <li>Abandoned Berlin — abandonedberlin.com</li>
+      <li>Digital Cosmonaut — digitalcosmonaut.com</li>
+      <li>UrbexHunt — urbexhunt.com</li>
+      <li>Urbex Buddies — urbex-buddies.com</li>
+      <li>LostFoundations — lostfoundations.org</li>
+    </ul>
+    <p class="method-foot">Built from a local SQLite database. No accounts, no tracking, no runtime database.</p>
+  </dialog>
+
+  <script src="vendor/maplibre-gl.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

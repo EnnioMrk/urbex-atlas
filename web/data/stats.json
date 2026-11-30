@@ -1,0 +1,54 @@
+{
+  "total": 11909,
+  "withCoords": 11431,
+  "bySource": [
+    {
+      "source": "urbex_hunt",
+      "n": 10970,
+      "with_coords": 10970,
+      "generated": 0
+    },
+    {
+      "source": "urbex_buddies",
+      "n": 613,
+      "with_coords": 135,
+      "generated": 0
+    },
+    {
+      "source": "digital_cosmonaut",
+      "n": 116,
+      "with_coords": 116,
+      "generated": 0
+    },
+    {
+      "source": "abandoned_berlin",
+      "n": 110,
+      "with_coords": 110,
+      "generated": 0
+    },
+    {
+      "source": "lost_foundations",
+      "n": 100,
+      "with_coords": 100,
+      "generated": 100
+    }
+  ],
+  "byQuality": [
+    {
+      "quality": "listed",
+      "n": 11279
+    },
+    {
+      "quality": "imported",
+      "n": 304
+    },
+    {
+      "quality": "documented",
+      "n": 226
+    },
+    {
+      "quality": "generated",
+      "n": 100
+    }
+  ]
+}

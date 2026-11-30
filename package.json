@@ -1,0 +1,24 @@
+{
+  "name": "urbex-atlas",
+  "version": "1.0.0",
+  "description": "Headless urbex place scraper and shared SQLite database",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "scrape": "node src/cli.js scrape",
+    "export": "node src/cli.js export",
+    "stats": "node src/cli.js stats",
+    "blocked": "node src/cli.js blocked",
+    "sources": "node src/cli.js sources"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "playwright-core": "^1.49.1"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
