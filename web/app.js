@@ -293,7 +293,7 @@ function initMap() {
         {
           id: "veil",
           type: "background",
-          paint: { "background-color": "#e9e5d9", "background-opacity": 0.18 },
+          paint: { "background-color": "#e3e4dd", "background-opacity": 0.18 },
         },
       ],
     },
@@ -334,7 +334,7 @@ function initMap() {
       source: "sites",
       filter: ["has", "point_count"],
       paint: {
-        "circle-color": "#e9e5d9",
+        "circle-color": "#e3e4dd",
         "circle-radius": ["step", ["get", "point_count"], 7, 10, 10, 30, 13],
         "circle-stroke-width": 1.3,
         "circle-stroke-color": "#151513",
@@ -358,7 +358,7 @@ function initMap() {
           "#151513",
         ],
         "circle-stroke-width": 1.4,
-        "circle-stroke-color": "#e9e5d9",
+        "circle-stroke-color": "#e3e4dd",
       },
     });
 

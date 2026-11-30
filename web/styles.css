@@ -1,11 +1,11 @@
 :root {
-  --paper: #e9e5d9;
-  --paper-2: #f2efe5;
-  --paper-3: #dcd7c8;
+  --paper: #e3e4dd;
+  --paper-2: #edece7;
+  --paper-3: #d5d7ce;
   --ink: #151513;
-  --ink-2: #4c4c45;
-  --rule: #bdb8a7;
-  --rule-2: #d3cec0;
+  --ink-2: #4a4c44;
+  --rule: #b7b9ac;
+  --rule-2: #cdcec3;
   --red: #b23a2a;
   --teal: #4f7c78;
   --top: 46px;
@@ -53,14 +53,13 @@ button { cursor: pointer; }
   border-bottom: 1px solid var(--ink);
   background: var(--paper);
   font-family: var(--mono);
-  font-size: 9.5px;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
+  font-size: 11px;
+  letter-spacing: 0.1em;
   position: relative;
   z-index: 5;
 }
 
-.brand { display: flex; align-items: center; gap: 9px; white-space: nowrap; }
+.brand { display: flex; align-items: center; gap: 9px; white-space: nowrap; text-transform: uppercase; }
 .brand-mark {
   width: 9px; height: 9px;
   background: var(--red);
@@ -86,7 +85,7 @@ button { cursor: pointer; }
   text-overflow: ellipsis;
 }
 
-.topcount { color: var(--ink-2); white-space: nowrap; }
+.topcount { color: var(--ink-2); white-space: nowrap; text-transform: uppercase; }
 
 .method-btn {
   border: 1px solid var(--ink);
@@ -94,7 +93,7 @@ button { cursor: pointer; }
   padding: 5px 9px 4px;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  font-size: 9px;
+  font-size: 11px;
   transition: background 120ms linear, color 120ms linear;
 }
 .method-btn:hover { background: var(--ink); color: var(--paper); }
@@ -131,7 +130,7 @@ button { cursor: pointer; }
 
 .kicker {
   font-family: var(--mono);
-  font-size: 9px;
+  font-size: 11px;
   letter-spacing: 0.16em;
   text-transform: uppercase;
   color: var(--ink-2);
@@ -144,8 +143,6 @@ h1 {
   letter-spacing: -0.045em;
   font-weight: 600;
 }
-h1 br + * { display: none; }
-
 .lede {
   margin: 0 0 16px;
   max-width: 33ch;
@@ -165,7 +162,7 @@ h1 br + * { display: none; }
 .counts div + div { border-left: 1px solid var(--rule); padding-left: 10px; }
 .counts dt {
   font-family: var(--mono);
-  font-size: 8.5px;
+  font-size: 11px;
   letter-spacing: 0.13em;
   text-transform: uppercase;
   color: var(--ink-2);
@@ -186,7 +183,7 @@ h1 br + * { display: none; }
 .search-label {
   display: block;
   font-family: var(--mono);
-  font-size: 8.5px;
+  font-size: 11px;
   letter-spacing: 0.14em;
   text-transform: uppercase;
   color: var(--ink-2);
@@ -202,14 +199,14 @@ h1 br + * { display: none; }
   font-size: 13px;
   outline: none;
 }
-.search input::placeholder { color: #87857a; }
+.search input::placeholder { color: #5e5d54; }
 .search input:focus { box-shadow: inset 0 0 0 1px var(--red); border-color: var(--red); }
 
 .filter { margin-bottom: 10px; }
 .filter-label {
   display: block;
   font-family: var(--mono);
-  font-size: 8.5px;
+  font-size: 11px;
   letter-spacing: 0.14em;
   text-transform: uppercase;
   color: var(--ink-2);
@@ -222,7 +219,7 @@ h1 br + * { display: none; }
   background: transparent;
   padding: 4px 6px 3px;
   font-family: var(--mono);
-  font-size: 8.5px;
+  font-size: 11px;
   letter-spacing: 0.06em;
   text-transform: uppercase;
   color: var(--ink-2);
@@ -247,7 +244,7 @@ h1 br + * { display: none; }
   align-items: center;
   gap: 8px;
   font-family: var(--mono);
-  font-size: 8.5px;
+  font-size: 11px;
   letter-spacing: 0.12em;
   text-transform: uppercase;
 }
@@ -262,7 +259,7 @@ h1 br + * { display: none; }
   color: #cfcabb;
   padding: 3px 6px 2px;
   font-family: var(--mono);
-  font-size: 8px;
+  font-size: 11px;
   letter-spacing: 0.1em;
   text-transform: uppercase;
 }
@@ -277,7 +274,7 @@ h1 br + * { display: none; }
 }
 .detail-meta {
   font-family: var(--mono);
-  font-size: 9px;
+  font-size: 11px;
   letter-spacing: 0.06em;
   color: #b9b6a8;
   text-transform: uppercase;
@@ -297,7 +294,7 @@ h1 br + * { display: none; }
   text-decoration: none;
   padding: 4px 7px 3px;
   font-family: var(--mono);
-  font-size: 8.5px;
+  font-size: 11px;
   letter-spacing: 0.06em;
   text-transform: uppercase;
 }
@@ -312,7 +309,7 @@ h1 br + * { display: none; }
   padding: 0 0 5px;
   border-bottom: 1px solid var(--ink);
   font-family: var(--mono);
-  font-size: 8px;
+  font-size: 11px;
   letter-spacing: 0.14em;
   text-transform: uppercase;
   color: var(--ink-2);
@@ -347,7 +344,7 @@ h1 br + * { display: none; }
 
 .frame {
   font-family: var(--mono);
-  font-size: 8.5px;
+  font-size: 11px;
   letter-spacing: 0.04em;
   color: var(--ink-2);
   padding-top: 2px;
@@ -372,7 +369,7 @@ h1 br + * { display: none; }
   gap: 6px;
   margin-top: 3px;
   font-family: var(--mono);
-  font-size: 8px;
+  font-size: 11px;
   letter-spacing: 0.05em;
   text-transform: uppercase;
   color: var(--ink-2);
@@ -396,7 +393,7 @@ h1 br + * { display: none; }
   border: 1px dashed var(--rule);
   text-align: center;
   font-family: var(--mono);
-  font-size: 9px;
+  font-size: 11px;
   letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--ink-2);
@@ -410,9 +407,8 @@ h1 br + * { display: none; }
   margin-top: 6px;
   border-top: 1px solid var(--ink);
   font-family: var(--mono);
-  font-size: 8px;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  font-size: 12px;
+  letter-spacing: 0.02em;
   color: var(--ink-2);
 }
 
@@ -431,7 +427,7 @@ h1 br + * { display: none; }
   background: var(--paper);
   border: 1px solid var(--ink);
   font-family: var(--mono);
-  font-size: 8px;
+  font-size: 11px;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   z-index: 2;
@@ -444,19 +440,18 @@ h1 br + * { display: none; }
   transform: translateX(-50%);
   bottom: 14px;
   padding: 4px 6px;
-  background: rgba(233, 229, 217, 0.88);
+  background: rgba(227, 228, 221, 0.88);
   font-family: var(--mono);
-  font-size: 8px;
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
+  font-size: 11px;
+  letter-spacing: 0.02em;
   color: var(--ink-2);
   z-index: 2;
 }
 
 .maplibregl-ctrl-attrib {
   font-family: var(--mono) !important;
-  font-size: 8px !important;
-  background: rgba(233, 229, 217, 0.86) !important;
+  font-size: 11px !important;
+  background: rgba(227, 228, 221, 0.86) !important;
 }
 
 /* ---------- method dialog ---------- */
@@ -478,7 +473,7 @@ h1 br + * { display: none; }
   background: transparent;
   padding: 4px 7px 3px;
   font-family: var(--mono);
-  font-size: 8px;
+  font-size: 11px;
   letter-spacing: 0.1em;
   text-transform: uppercase;
 }
@@ -491,7 +486,7 @@ h1 br + * { display: none; }
 .method h3 {
   margin: 16px 0 4px;
   font-family: var(--mono);
-  font-size: 9px;
+  font-size: 11px;
   letter-spacing: 0.12em;
   text-transform: uppercase;
 }
@@ -502,9 +497,8 @@ h1 br + * { display: none; }
   padding-top: 10px;
   border-top: 1px solid var(--rule);
   font-family: var(--mono);
-  font-size: 8.5px !important;
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
+  font-size: 12px !important;
+  letter-spacing: 0.03em;
 }
 
 /* ---------- responsive ---------- */
@@ -517,7 +511,7 @@ h1 br + * { display: none; }
     padding: 0 12px;
   }
   .readout, .topcount { display: none; }
-  .brand-name { font-size: 9px; }
+  .brand-name { font-size: 11px; }
 
   .shell {
     grid-template-columns: 1fr;
@@ -531,17 +525,20 @@ h1 br + * { display: none; }
   .counts { margin-bottom: 14px; }
   .detail { margin: 0 -14px 14px; padding: 13px 14px 15px; }
   .row.is-selected::before { left: -14px; }
-  .legend { left: 8px; bottom: 8px; }
+  .legend { display: none; }
   .mapnote { display: none; }
   .panel-foot { padding-bottom: 14px; }
 }
 
 @media (max-width: 480px) {
   .chips { gap: 3px; }
-  .chip { font-size: 8px; padding: 4px 5px 3px; }
+  .chip { font-size: 11px; padding: 4px 5px 3px; }
   .row-name { font-size: 13px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
 }
+
+/* No live user location is shown, so remove MapLibre's pulse. */
+.maplibregl-user-location-dot::before { animation: none !important; }

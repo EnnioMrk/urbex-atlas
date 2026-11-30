@@ -9,7 +9,7 @@ It collects public place data from several sites, normalizes it into one schema,
 | Source | Rows | Coordinates | Notes |
 |---|---:|---:|---|
 | urbex_hunt | 10,970 | 10,970 | Germany; public Supabase endpoint |
-| urbex_buddies | 613 | 0 | Berlin public list; coordinates not exposed |
+| urbex_buddies | 613 | 135 | Berlin public list; 135 coordinates resolved or geocoded |
 | digital_cosmonaut | 116 | 116 | KML feed |
 | abandoned_berlin | 110 | 110 | KML feed |
 | lost_foundations | 100 | 100 | Berlin hub; entries marked `generated` |
@@ -28,6 +28,10 @@ node src/cli.js scrape --source=urbex_hunt --limit=1000
 # scrape all public sources
 node src/cli.js scrape
 
+# resolve missing coordinates from other sources, then geocode the rest
+node src/cli.js resolve
+node src/cli.js geocode --limit=80
+
 # record blocked sources
 node src/cli.js blocked
 
@@ -37,7 +41,14 @@ node src/cli.js sources
 
 # export
 node src/cli.js export
+
+# rebuild the website data
+node src/build-site.js
 ```
+
+Live site: https://urbex.ennio.vip
+
+The site is a read-only static build in `web/`. It uses MapLibre GL, local fonts and a compact `web/data/site.json`. `Dockerfile` and `deploy/nginx.conf` serve it on Dokploy.
 
 Outputs go to `exports/`:
 
