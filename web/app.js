@@ -68,6 +68,31 @@ function normalize(value) {
     .replace(/[\u0300-\u036f]/g, "");
 }
 
+const FRAME_PARAM = "f";
+
+function sharedFrame() {
+  const value = new URL(location.href).searchParams.get(FRAME_PARAM);
+  return value ? decodeURIComponent(value) : null;
+}
+
+function linkForSite(site) {
+  const url = new URL(location.href);
+  url.search = "";
+  url.hash = "";
+  if (site) url.searchParams.set(FRAME_PARAM, site.frame);
+  return url.toString();
+}
+
+function writeUrl(site, mode = "push") {
+  const next = linkForSite(site);
+  if (next === location.href) return;
+  try {
+    history[mode === "replace" ? "replaceState" : "pushState"]({ f: site ? site.frame : null }, "", next);
+  } catch {
+    // history is unavailable in some embedded viewers
+  }
+}
+
 function bboxOf(sites) {
   if (!sites.length) return null;
   let minLon = 180, minLat = 90, maxLon = -180, maxLat = -90;
@@ -159,6 +184,32 @@ function renderList() {
   el.list.replaceChildren(frag);
 }
 
+async function copyText(text) {
+  try {
+    if (navigator.clipboard && window.isSecureContext) {
+      await navigator.clipboard.writeText(text);
+      return true;
+    }
+  } catch {
+    // fall through to the legacy path
+  }
+  const field = document.createElement("textarea");
+  field.value = text;
+  field.setAttribute("readonly", "");
+  field.style.position = "fixed";
+  field.style.top = "-1000px";
+  document.body.appendChild(field);
+  field.select();
+  let ok = false;
+  try {
+    ok = document.execCommand("copy");
+  } catch {
+    ok = false;
+  }
+  field.remove();
+  return ok;
+}
+
 function renderDetail(site) {
   if (!site) {
     el.detail.hidden = true;
@@ -180,6 +231,36 @@ function renderDetail(site) {
   el.detailDesc.hidden = !site.description;
 
   const links = [];
+
+  const copy = document.createElement("button");
+  copy.type = "button";
+  copy.textContent = "Copy link";
+  copy.setAttribute("aria-label", `Copy the link to ${site.name}`);
+  copy.addEventListener("click", async () => {
+    const link = linkForSite(site);
+    const ok = await copyText(link);
+    copy.textContent = ok ? "Link copied" : "Copy failed";
+    copy.classList.toggle("is-copied", ok);
+    setTimeout(() => {
+      copy.textContent = "Copy link";
+      copy.classList.remove("is-copied");
+    }, 1800);
+  });
+  links.push(copy);
+
+  if (navigator.share) {
+    const share = document.createElement("button");
+    share.type = "button";
+    share.textContent = "Share";
+    share.setAttribute("aria-label", `Share ${site.name}`);
+    share.addEventListener("click", () => {
+      navigator
+        .share({ title: `${site.name} · ${site.frame}`, text: `${site.name} (${site.frame}) — Urbex Atlas Berlin`, url: linkForSite(site) })
+        .catch(() => {});
+    });
+    links.push(share);
+  }
+
   if (site.url) {
     const a = document.createElement("a");
     a.href = site.url;
@@ -235,26 +316,37 @@ function updateSelected() {
   );
 }
 
-function selectSite(site) {
+function selectSite(site, options = {}) {
+  const { write = "push", fly = true, scroll = true, replace = false } = options;
   state.selected = site;
   renderDetail(site);
   renderList();
   updateSelected();
 
+  if (write !== "none") writeUrl(site, replace ? "replace" : write);
+
   if (!site) {
     el.readout.textContent = "52.5200° N  13.4050° E";
+    document.title = "Urbex Atlas · Berlin, after use";
     return;
   }
   el.readout.textContent = `${site.frame}  ${site.name.toUpperCase()}`;
-  if (map && mapReady) {
-    map.flyTo({
-      center: [site.lon, site.lat],
-      zoom: Math.max(map.getZoom(), 14.2),
-      duration: 900,
-      essential: true,
-    });
+  document.title = `${site.name} · ${site.frame} · Urbex Atlas`;
+  if (fly) {
+    if (map && mapReady) {
+      map.flyTo({
+        center: [site.lon, site.lat],
+        zoom: Math.max(map.getZoom(), 14.2),
+        duration: 900,
+        essential: true,
+      });
+    } else {
+      state.pendingFly = site;
+    }
   }
-  el.detail.scrollIntoView({ behavior: "smooth", block: "nearest" });
+  if (scroll) el.detail.scrollIntoView({ behavior: "smooth", block: "nearest" });
+  const row = el.list.querySelector(".row.is-selected");
+  if (row) row.scrollIntoView({ block: "nearest" });
 }
 
 function initMap() {
@@ -423,6 +515,12 @@ function initMap() {
 
     updateMapData();
     updateSelected();
+
+    if (state.pendingFly) {
+      const target = state.pendingFly;
+      state.pendingFly = null;
+      map.jumpTo({ center: [target.lon, target.lat], zoom: 14.2 });
+    }
   });
 
   map.on("error", (e) => {
@@ -486,6 +584,28 @@ async function boot() {
 
   applyFilters();
   initMap();
+
+  const frame = sharedFrame();
+  if (frame) {
+    const site =
+      state.data.sites.find((s) => s.frame.toLowerCase() === frame.toLowerCase()) ??
+      state.data.sites.find((s) => String(s.id) === frame);
+    if (site) {
+      selectSite(site, { write: "none", fly: true, scroll: false });
+    }
+  }
+
+  window.addEventListener("popstate", () => {
+    const next = sharedFrame();
+    if (!next) {
+      selectSite(null, { write: "none", scroll: false });
+      return;
+    }
+    const site =
+      state.data.sites.find((s) => s.frame.toLowerCase() === next.toLowerCase()) ??
+      state.data.sites.find((s) => String(s.id) === next);
+    selectSite(site ?? null, { write: "none", scroll: false });
+  });
 }
 
 boot();

@@ -287,7 +287,8 @@ h1 {
   line-height: 1.45;
 }
 .detail-links { display: flex; flex-wrap: wrap; gap: 6px; }
-.detail-links a {
+.detail-links a,
+.detail-links button {
   display: inline-block;
   border: 1px solid #5f5d52;
   color: var(--paper);
@@ -297,8 +298,12 @@ h1 {
   font-size: 11px;
   letter-spacing: 0.06em;
   text-transform: uppercase;
+  background: transparent;
+  cursor: pointer;
 }
-.detail-links a:hover { background: var(--paper); color: var(--ink); border-color: var(--paper); }
+.detail-links a:hover,
+.detail-links button:hover { background: var(--paper); color: var(--ink); border-color: var(--paper); }
+.detail-links button.is-copied { background: var(--paper); color: var(--ink); border-color: var(--paper); }
 
 /* ---------- list ---------- */
 

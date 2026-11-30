@@ -48,7 +48,7 @@ node src/build-site.js
 
 Live site: https://urbex.ennio.vip
 
-The site is a read-only static build in `web/`. It uses MapLibre GL, local fonts and a compact `web/data/site.json`. `Dockerfile` and `deploy/nginx.conf` serve it on Dokploy.
+The site is a read-only static build in `web/`. It uses MapLibre GL, local fonts and a compact `web/data/site.json`. Each frame has a shareable address, `?f=<frame>`. `Dockerfile` and `deploy/nginx.conf` serve it on Dokploy.
 
 Outputs go to `exports/`:
 

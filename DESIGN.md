@@ -42,7 +42,7 @@ Functional text is at least 11px. Body text is 13–14px. The title is 34–46px
 
 - **Frame row**: frame number in mono, name, confidence dot, source abbreviations.
 - **Chips**: rectangular, 1px rule, ink fill when active. Documented active state is red.
-- **Detail card**: ink ground, paper text, source and OpenStreetMap links.
+- **Detail card**: ink ground, paper text, copy-link and share buttons, source and OpenStreetMap links.
 - **Map pins**: documented red, listed ink, generated teal. Selected pin gets a red halo and ring.
 - **Legend**: paper box, bottom left.
 - **Method dialog**: paper sheet with source list and limits.
